@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <section class="hero">
+            <h1 class="tracking-in-expand-fwd-top">Creative Motion</h1>
+            <p class="tracking-in-expand-fwd-top">Experience smooth interactions.</p>
+            <button class="tracking-in-expand-fwd-top" type="button" onclick="ScrollDown()">Get Started</button>
+        </section>
+
+        <section class="feature-cards" id="features">
+            <h2>Features</h2>
+            <div class="card">
+
+                <div class="card1">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <span class="icon">🚀</span>
+                            <h3>Fast Performance</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Optimized code ensures your animations run at 60fps without lag.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card1">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <span class="icon">🎨</span>
+                            <h3>Modern Design</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Clean aesthetics combined with meaningful motion design.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card1">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <span class="icon">📱</span>
+                            <h3>Responsive</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Animations that look great on mobile, tablet, and desktop.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+<script>
+    function ScrollDown() {
+        document.getElementById('features').scrollIntoView({ behavior: 'smooth' })
+    }
+</script>
+
+</html>
